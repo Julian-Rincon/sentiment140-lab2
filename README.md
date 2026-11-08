@@ -2,6 +2,8 @@
 
 Sistema de clasificación binaria de sentimientos (`negative` / `positive`) sobre el dataset **Sentiment140**, comparado experimentalmente en tres etapas (preprocesamiento → representación → clasificador), con trazabilidad completa en **MLflow** y despliegue en **AWS**. Implementa el contrato definido en la guía **"Análisis de sentimientos"** (Laboratorio II - 2026 S02, PLN, Universidad Sergio Arboleda) — ver [Importante/Laboratorio 2 - Análisis de Sentimientos.pdf](Importante/Laboratorio%202%20-%20Análisis%20de%20Sentimientos.pdf).
 
+<p align="center"><a href="https://julian-rincon.github.io/assets/videos/sentiment140.mp4"><img src="https://julian-rincon.github.io/assets/videos/sentiment140.jpg" width="720" alt="▶ Ver el video (~1 min, en inglés con subtítulos)"></a><br><sub>▶ Ver el video (~1 min, en inglés con subtítulos)</sub></p>
+
 ## Integrantes
 
 Ver [MIEMBROS.md](MIEMBROS.md) para el mapeo `member_id` ↔ integrante ↔ Notebook Instance asignada (Anexo A.2).
