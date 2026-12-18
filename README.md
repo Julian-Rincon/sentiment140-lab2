@@ -23,7 +23,7 @@ Ver [MIEMBROS.md](MIEMBROS.md) para el mapeo `member_id` ↔ integrante ↔ Note
 | MLflow Tracking Server | ✅ En producción, con `--serve-artifacts`, accesible públicamente |
 | T0 / B0 y comparaciones obligatorias (los 5 integrantes) | ✅ Registradas, mínimo individual cumplido por los 5 (`valid_configurations>=3`, ≥2 etapas) |
 | Pipeline candidato, ablación y configuración final | ✅ Candidato `R_TFIDF_UNI_BI` + `C_LOGREG`, ablación de representación evaluada (`macro_f1_delta=0.0184`), revisión final con `max_features=300000` registrada como `EXTRA` |
-| Modelo final (`sentiment140@champion`) | ✅ Reentrenado con los 1.360.000 registros de train, evaluado una vez en test (`test_macro_f1=0.8244`), registrado en el Model Registry |
+| Modelo final (`sentiment140@champion`) | ✅ Reentrenado con los 1.360.000 registros de train, evaluado una vez en test (`test_macro_f1=0.8244`) el 2026-09-17, registrado en el Model Registry |
 | `reports/error_analysis.csv` / `.md` | ✅ 30 errores muestreados (semilla 42), registrados como artefactos del run final |
 | API FastAPI (`api/main.py`) | ✅ Implementada contra el Anexo A.5 y **desplegada públicamente** |
 | `notebooks/experiment_audit.ipynb` | ✅ Reconstruye protocolo, runs y contribuciones consultando MLflow en vivo |
@@ -127,6 +127,10 @@ uvicorn api.main:app --reload
 ```
 
 Docs interactivas en `http://127.0.0.1:8000/docs`.
+
+## Licencia y datos
+
+El código de este repositorio se publica bajo [MIT](LICENSE). El dataset **Sentiment140** (Go, Bhayani y Huang, 2009, *Twitter Sentiment Classification using Distant Supervision*; copia `adilbekovich/Sentiment140Twitter`) conserva sus propios términos: el repositorio solo incluye las particiones del protocolo y la muestra de 30 errores, no el dataset completo. La guía del laboratorio en [`Importante/`](Importante/) es material del curso y no queda cubierta por la licencia del código.
 
 ---
 
